@@ -140,3 +140,6 @@ https://archive.org/download/TikCDN/video/7725515370198600982/6907edae775bc0a9/7
 https://onlyfiles.com/w3w8AbgLVi6b/7725515370198600982.metadata.json
 https://tikcdn10.files.int.yt/video/7725515370198600982/929ed7eba483b7e0/7725515370198600982.metadata.json
 https://archive.org/download/TikCDN/video/7725515370198600982/929ed7eba483b7e0/7725515370198600982.metadata.json
+https://onlyfiles.com/wWwxAmglTDmX/7711790619290520328.mp3
+https://tikcdn10.files.int.yt/audio/7711790619290520328/14a89132e64d667b/7711790619290520328.mp3
+https://archive.org/download/TikCDN/audio/7711790619290520328/14a89132e64d667b/7711790619290520328.mp3
